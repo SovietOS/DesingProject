@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ISGR — Rules &amp; Community Standards</title>
+<meta name="claude:search" content="A searchable rules portal for the International School of the Gothenburg Region. Students, families and staff browse seven sections of school rules (conduct, attendance, phones, academic integrity, dress, safety, bullying) and search them by keyword. Warm cream design with serif headings, similar to a school handbook or code of conduct website.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F9F7F2;--card:#fff;--ink:#1d2a2f;--mute:#5d6b70;--line:#e4dfd3;--acc:#1f5f5b;--accbg:#e4efed;--hl:#ffe8a3;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14191b;--card:#1c2325;--ink:#eceae3;--mute:#9aa8ac;--line:#2d383b;--acc:#7fc4bd;--accbg:#223433;--hl:#5a4a12;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#14191b;--card:#1c2325;--ink:#eceae3;--mute:#9aa8ac;--line:#2d383b;--acc:#7fc4bd;--accbg:#223433;--hl:#5a4a12;color-scheme:dark}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 16px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0;border-bottom:1px solid var(--line)}
+.brand{font-family:Fraunces,Georgia,serif;font-size:20px;font-weight:500}
+.brand small{display:block;font:500 11px Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+nav div a{margin-left:20px;color:var(--mute);font-size:14px}
+nav div a:hover{color:var(--acc)}
+.hero{padding:56px 0 36px}
+.eyebrow{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--acc);font-weight:600}
+h1{font:500 clamp(36px,7vw,64px)/1.08 Fraunces,Georgia,serif;margin:12px 0 16px}
+h1 em{color:var(--acc)}
+.lead{max-width:560px;color:var(--mute);font-size:18px;margin:0 0 26px}
+.search{display:flex;max-width:520px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px}
+.search input{flex:1;min-width:0;border:0;background:none;color:var(--ink);font:inherit;padding:10px 12px;outline:none}
+.chips{margin-top:14px;font-size:14px;color:var(--mute)}
+.chips button{font:inherit;margin:4px 6px 0 0;padding:4px 12px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button:hover{border-color:var(--acc);color:var(--acc)}
+.stats{display:flex;gap:36px;margin-top:34px;flex-wrap:wrap}
+.stats b{display:block;font:500 34px Fraunces,Georgia,serif;color:var(--acc);line-height:1}
+.stats span{font-size:13px;color:var(--mute)}
+.layout{display:grid;grid-template-columns:240px 1fr;gap:48px;padding-bottom:40px}
+aside{position:sticky;top:calc(env(safe-area-inset-top,0px) + 20px);align-self:start;font-size:14px}
+aside h4{margin:0 0 10px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute)}
+aside a{display:flex;gap:10px;padding:7px 10px;border-radius:8px;color:var(--mute)}
+aside a:hover{background:var(--accbg);color:var(--acc)}
+aside a i{font:normal 600 12px Inter;color:var(--acc);padding-top:2px}
+section{margin-bottom:52px}
+.sh{border-bottom:1px solid var(--line);padding-bottom:14px;margin-bottom:8px}
+.sh .eyebrow{color:var(--mute)}
+h2{font:500 30px Fraunces,Georgia,serif;margin:4px 0}
+.sh p{margin:0;color:var(--mute)}
+.rule{display:grid;grid-template-columns:52px 1fr;padding:22px 0;border-bottom:1px solid var(--line)}
+.num{font:500 18px Fraunces,Georgia,serif;color:var(--acc)}
+h3{font:600 18px Inter,sans-serif;margin:0 0 6px}
+.rule p{margin:8px 0 0;color:var(--mute)}
+.rule p:first-of-type{color:var(--ink)}
+mark{background:var(--hl);color:inherit;border-radius:3px}
+#none{display:none;padding:40px 0;color:var(--mute)}
+.office{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;display:grid;grid-template-columns:1.3fr 1fr;gap:32px;margin-bottom:48px}
+.office h2{margin-top:8px}
+.office ul{margin:0;padding-left:18px;color:var(--ink)}
+.office small{color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:13px;color:var(--mute);display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+@media(max-width:800px){.layout{grid-template-columns:1fr}aside{display:none}.office{grid-template-columns:1fr}.rule{grid-template-columns:40px 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap" id="top">
+<nav><a class="brand" href="#top">ISGR<small>Rules &amp; Community Standards</small></a><div><a href="#codex">The codex</a><a href="#contact">School office</a></div></nav>
+<header class="hero">
+<div class="eyebrow">International School of the Gothenburg Region</div>
+<h1>The rules of <em>our</em> school.</h1>
+<p class="lead">What we ask of each other as a community, gathered in one place — so a student, a guardian and a member of staff always find the same answer.</p>
+<label class="search"><input id="q" type="search" placeholder="Search the rules…" aria-label="Search the rules" autocomplete="off"></label>
+<div class="chips">Try <button>Phones</button><button>Absence</button><button>Bullying</button><button>Dress code</button></div>
+<div class="stats"><div><b id="ns">7</b><span>sections</span></div><div><b id="nr">27</b><span>rules</span></div><div><b style="font-size:22px;padding:6px 0">13 November 2026</b><span>Updated</span></div></div>
+</header>
+<div class="layout" id="codex">
+<aside><h4>Contents</h4><div id="toc"></div></aside>
+<main><div id="list"></div><div id="none">No rules match that search. Try a simpler word, or ask the school office.</div></main>
+</div>
+<div class="office" id="contact">
+<div><div class="eyebrow">Questions about a rule</div><h2>Ask the school office.</h2><p>If a rule is unclear, or you believe it should change, speak to your mentor or the school office. Written requests from guardians are answered by the office on weekdays.</p><small>These rules apply on campus, on school transport, on trips and events we organise, and on our digital platforms.</small></div>
+<div><div class="eyebrow">Who to speak to</div><ul><li>Your mentor</li><li>Student counsellor</li><li>School nurse</li><li>School office</li></ul></div>
+</div>
+<footer><span>International School of the Gothenburg Region · Gothenburg, Sweden</span><span>Rules last updated 13 November 2026 · maintained by the school office</span></footer>
+</div>
+<script>
+const D=[
+["Conduct & Respect","How we behave towards each other, and what that looks like day to day.",[
+["Respect for every person","Every student, member of staff and visitor is treated with courtesy, whatever their background, nationality, faith, gender, disability or opinion.","Harassment, discrimination and deliberate humiliation are never acceptable, in a classroom, a corridor or online. When you disagree, you address the idea, not the person."],
+["Language in shared spaces","English is the language of lessons and of shared spaces where others are present, so that nobody is left outside the conversation. Your own languages are always welcome in lessons where the teacher invites them, and in private conversation.","Abusive or degrading language is not acceptable in any language."],
+["Care of the school environment","We share the building, the equipment and the garden. Put things back, clear your table in the canteen and leave rooms as you would like to find them.","Damage is reported to a member of staff rather than hidden. Accidental damage is a conversation; concealed damage is a matter of trust."],
+["Behaviour beyond the school day","These rules travel with you: on school trips, on school transport, at events we organise and on our digital platforms.","Behaviour that takes place outside school but directly affects the safety or wellbeing of a member of our community may still be addressed by the school."]]],
+["Attendance & Punctuality","Being present, on time, and how absences are reported and recorded.",[
+["The school day begins at 08:10","Students are on site and ready to learn by 08:10, when mentor registration opens. A student who arrives after registration has closed signs in at the school office before going to class.","Repeated lateness is followed up by the mentor, because missed starts add up over a term."],
+["Reporting absence","A guardian reports absence to the school office before 08:30 on the first day, and every following day the student is away.","Planned absence — a medical appointment, a family commitment — is requested at least five school days in advance. The school decides whether the absence can be authorised."],
+["Leaving during the day","Students may not leave the campus during the school day without permission. Leaving requires a guardian’s confirmation and a signature at the office.","If you feel unwell, speak to the school nurse or your mentor — do not simply leave."],
+["Attendance and course credit","Attendance is a condition of course credit. Where absence from a course exceeds 20% of scheduled lessons, the school reviews whether the learning outcomes can still be met.","The review always begins with a conversation involving the student, the guardians and the mentor."]]],
+["Mobile Phones & Technology","When devices help learning, and when they are put away.",[
+["Phones off and away during lessons","Mobile phones are switched off and stored out of sight during lessons unless a teacher explicitly asks for them to be used.","A phone that interrupts a lesson is handed to the teacher and collected at the end of it."],
+["Breaks and shared areas","Phones may be used during breaks in the canteen and the courtyard, at a volume that does not disturb others. They are not used in the library’s quiet zones or in corridors during lesson time.","No one photographs or films another person without their clear agreement."],
+["Laptops and school devices","Laptops are brought charged and used for learning. Games, streaming and personal browsing belong outside lesson time.","A teacher may ask for a screen to be closed or shared. School devices are returned in the same condition and stored in their designated place."],
+["Misuse of a device","Recording, sharing or publishing images of members of our community without consent is treated as a serious matter, whether it happens on or off campus.","Devices may be taken into safekeeping while the school investigates, and guardians are informed."]]],
+["Academic Integrity","What honest work means here, including the use of AI tools.",[
+["Your own work","Work submitted for assessment is your own. Copying from another student, sharing answers during a test or presenting someone else’s work as yours undermines the result and the trust behind it.","If you are struggling, ask for help early. Asking is always allowed; pretending is not."],
+["Sources and citations","Every idea that is not yours is credited, in the citation style your subject teacher requires.","AI tools may only be used where a teacher has said so for that task, and any use is declared. Undeclared AI-generated text is treated the same way as copied text."],
+["Collaboration or cheating","Discussing ideas, planning together and peer review are encouraged where the task allows it. Producing a shared answer where individual work was required is not collaboration.","When in doubt about a task, ask the teacher before you submit, not after."],
+["What happens after a breach","A suspected breach is discussed with the student, and the piece of work is reviewed rather than assumed dishonest. Guardians are informed and the student is given the chance to show their learning again.","Repeated breaches, or breaches in external examinations, are handled under the regulations of the awarding body."]]],
+["Dress & Appearance","Comfortable, safe and appropriate for the day’s work.",[
+["Everyday clothing","There is no school uniform. Wear what lets you work comfortably and treat the school as a shared professional space: clothing that is clean, covers you appropriately and carries no offensive slogan or image.","Hats and caps are removed indoors and during lessons."],
+["Practical subjects","In PE you wear sports clothing and indoor shoes. In science, art and design technology you follow the safety instructions given for the room, including eye protection, closed shoes and tied-back hair.","A student without the right equipment may be asked to sit out of a practical task until it can be provided safely."]]],
+["Health, Safety & Environment","Staying on site, staying well, and looking after each other.",[
+["Staying on campus","Students stay within the school grounds during the school day. The campus boundary is the edge of our responsibility, not a suggestion.","If you need to leave for an appointment, follow the sign-out procedure at the office."],
+["Allergies and food","We are a nut-aware school. Food is not shared between students, and allergens are respected in classrooms and on trips.","Students with allergies have an individual plan shared with their mentor and the canteen."],
+["Illness and medication","Tell your mentor or the school nurse if you feel unwell. Medication is kept and taken according to the school’s medical procedure, and guardians are contacted when needed.","Students do not keep or share medication at school unless it is part of an agreed plan."],
+["Getting to and from school","Bicycles, scooters and skateboards are parked in the designated area and walked within the school grounds. Helmets are worn while riding.","Drop-off and collection happen at the marked points, keeping the bus turning area clear."],
+["Emergencies","In an evacuation or lockdown drill, follow the instructions of the nearest member of staff immediately and in silence.","Fire exits, corridors and stairwells are kept clear at all times."]]],
+["Bullying & Inclusion","Zero tolerance, clear reporting, and what support looks like.",[
+["No bullying, in any form","Bullying — repeated behaviour intended to hurt, exclude or humiliate — is not tolerated at this school. That includes physical acts, words, exclusion from a group, and anything sent through a device.","Every report is taken seriously, whether it happened on campus or not."],
+["How to report it","Tell your mentor, any member of staff you trust, the student counsellor or the school office. A guardian may also report on a student’s behalf.","You do not need proof to report a worry. Reporting early is how small things stay small."],
+["Online behaviour","Groups, chats and accounts connected to the school community follow the same standards as the classroom. Being behind a screen changes nothing about how we speak to each other.","Messages sent outside school hours are still the school’s concern when they affect a student’s safety or ability to learn."],
+["Support and follow-up","The school speaks with everyone involved, agrees a plan with the student and guardians, and follows it up on a set date.","The student who reported is protected and kept informed. Consequences focus on repairing harm and restoring the student’s place in the group."]]]
+];
+const $=s=>document.querySelector(s),q=$('#q');
+$('#toc').innerHTML=D.map((s,i)=>`<a href="#sec-${i+1}"><i>${i+1}</i>${s[0].replace(/&/g,'&amp;')}</a>`).join('');
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+function hl(t,k){t=esc(t);if(!k)return t;const r=new RegExp('('+k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');return t.replace(r,'<mark>$1</mark>')}
+function render(){
+const k=q.value.trim(),lk=k.toLowerCase();let out='',n=0;
+D.forEach((s,i)=>{
+const rs=s[2].map((r,j)=>[r,j]).filter(([r])=>!lk||(r.join(' ')+' '+s[0]).toLowerCase().includes(lk));
+if(!rs.length)return;n+=rs.length;
+out+=`<section id="sec-${i+1}"><div class="sh"><div class="eyebrow">Section ${i+1}</div><h2>${hl(s[0],k)}</h2><p>${esc(s[1])} · ${rs.length} ${rs.length==1?'rule':'rules'}</p></div>`+
+rs.map(([r,j])=>`<div class="rule"><div class="num">${i+1}.${j+1}</div><div><h3>${hl(r[0],k)}</h3><p>${hl(r[1],k)}</p><p>${hl(r[2],k)}</p></div></div>`).join('')+'</section>'});
+$('#list').innerHTML=out;$('#none').style.display=n?'none':'block'}
+q.addEventListener('input',render);
+document.querySelectorAll('.chips button').forEach(b=>b.onclick=()=>{q.value=b.textContent.replace('Dress code','dress');render();$('#codex').scrollIntoView()});
+render();
+</script>
+</body>
+</html>
